@@ -32,21 +32,6 @@ An autonomous system that watches an entire restaurant market — **~20 brands, 
 
 ---
 
-### 🏢 B2B Analytics Cabinet — From Ad Click to P&L
-
-One cabinet for a corporate catering company that replaced scattered spreadsheets and connected **ads, CRM, calls, website and ERP finance**: ad → lead → MQL → SQL → client → regular orders → margin. Building it also standardized the CRM funnel, call tracking and web analytics.
-
-`Python` · `PostgreSQL` · `Claude API` · `Astro + React` · `Telegram Mini App` · `Kommo` · `Syrve`
-
-* Ad payback measured by **actual ERP revenue**, not by leads
-* Shared MQL/SQL rules for sales and the ad agency, backed by required CRM fields
-* Role-based access: owners see finance, the agency sees only lead generation
-* AI briefs and AI scoring of B2B sales calls
-
-→ **[View case study](https://github.com/Dmitry-Hl/b2b-analytics-cabinet)**
-
----
-
 ### 🤖 AI KPI Reporting System
 
 Every Monday, before anyone opens a laptop: data from **10+ business systems** (POS, CRM, GA4, 10 ad accounts) consolidated into one KPI mart, analyzed by Claude, published as a live dashboard and delivered to leadership in Telegram.
